@@ -297,12 +297,6 @@ This project demonstrates practical understanding of:
 
 ---
 
-# Resume Description
-
-Developed an embedded Automotive Battery Management System (BMS) with real-time ADC-based voltage and temperature monitoring, SOC estimation, passive cell balancing, fault detection, and CAN communication for enhanced EV battery safety and diagnostics.
-
----
-
 # Conclusion
 
 The Automotive Battery Management System project successfully demonstrates the implementation of essential battery monitoring and protection functionalities required in modern Electric Vehicles. The system improves battery safety, enhances operational reliability, and provides a strong foundation for advanced automotive battery management applications.
